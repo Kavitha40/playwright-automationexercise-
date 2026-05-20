@@ -1,0 +1,16 @@
+{
+  "dev": {
+    "baseURL": "https://www.automationexercise.com",
+    "user": {
+      "name": "Kavi Test",
+      "email": "kavi_test_1234@example.com"
+    }
+  },
+  "qa": {
+    "baseURL": "https://qa.automationexercise.com",
+    "user": {
+      "name": "QA User",
+      "email": "qa_user@example.com"
+    }
+  }
+}
